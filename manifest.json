@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Chaos X",
+  "version": "0.1.0",
+  "description": "A story game that spreads through open pages and can be fully reversed.",
+  "permissions": ["tabs", "storage"],
+  "host_permissions": ["<all_urls>"],
+  "background": { "service_worker": "background.js" },
+  "action": {
+    "default_title": "Chaos X",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [{
+    "matches": ["<all_urls>"],
+    "css": ["game.css"],
+    "js": ["game.js"],
+    "run_at": "document_idle"
+  }]
+}

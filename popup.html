@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chaos X</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="card">
+    <header><span class="sigil">X</span><div><h1>Chaos X</h1><p id="subtitle">Гра змінює саму сторінку</p></div></header>
+    <div class="language"><button id="ua" type="button" aria-pressed="true">UA</button><button id="en" type="button" aria-pressed="false">EN</button></div>
+    <p id="status" class="status" role="status">Хаос зупинено</p>
+    <p id="level-label" class="level-label">ОБЕРИ РІВЕНЬ ПЕРЕД СТАРТОМ</p>
+    <div class="levels" role="group" aria-label="Chaos level">
+      <button class="level selected" data-level="1" type="button"><b>I</b><span><strong id="level1-name">Відлуння</strong><small id="level1-desc">Повільний сюжет · 12 хв</small></span></button>
+      <button class="level" data-level="2" type="button"><b>II</b><span><strong id="level2-name">Розлом</strong><small id="level2-desc">Звичайний темп · 9 хв</small></span></button>
+      <button class="level" data-level="3" type="button"><b>III</b><span><strong id="level3-name">Сингулярність</strong><small id="level3-desc">Швидкий хаос · 5 хв</small></span></button>
+    </div>
+    <button id="toggle" class="primary" type="button">Почати сюжет</button>
+    <p id="hint" class="hint">Усі відкриті сайти пов’язані. Зупинка відновить їх.</p>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>
